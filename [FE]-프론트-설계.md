@@ -10,4 +10,5 @@
 9. 카드를 드래그해서 이동할 수 있다.
 
 # 순서도
-<img width="1731" alt="순서도" src="https://user-images.githubusercontent.com/17706346/162399748-c996499d-6528-407b-9b0d-660e50d42bbd.png">
+![image](https://user-images.githubusercontent.com/75062526/162658027-a1c8bee3-9295-4107-b5d6-f14190d7cf9e.png)
+![image](https://user-images.githubusercontent.com/75062526/162658060-71d331cd-c2e8-4fef-aa24-06f54fe10f0d.png)
