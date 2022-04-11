@@ -29,7 +29,8 @@
     "contents": "테스트입니다UPdate",
     "writer": "DONE"
 }
-``````json
+```
+```json
 전체 조회(GET)
 [
     {
