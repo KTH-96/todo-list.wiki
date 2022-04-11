@@ -14,3 +14,50 @@
 #### 2번째 정의
 ![스크린샷 2022-04-06 오후 6 18 56](https://user-images.githubusercontent.com/87681380/161942078-35ff10e6-7aee-42bf-81e3-d28c88aedc89.png)
 
+### Json mock API
+```json
+업데이트(PUT)
+{
+    "cardIndex": "3",
+    "title": "테스트UPdate",
+    "contents": "테스트입니다UPdate",
+    "cardStatus": "DONE"
+}
+저장(POST)
+{
+    "title": "테스트UPdate",
+    "contents": "테스트입니다UPdate",
+    "writer": "DONE"
+}
+``````json
+전체 조회(GET)
+[
+    {
+        "id": 1,
+        "cardIndex": 1,
+        "title": "테스트1",
+        "contents": "테스트입니다1",
+        "writer": "얀",
+        "createdTime": "2022-04-08T23:04:41.279166",
+        "cardStatus": "TODO"
+    },
+    {
+        "id": 2,
+        "cardIndex": 2,
+        "title": "테스트2",
+        "contents": "테스트입니다2",
+        "writer": "얀",
+        "createdTime": "2022-04-08T23:04:41.280061",
+        "cardStatus": "PROGRESS"
+    },
+    {
+        "id": 3,
+        "cardIndex": 3,
+        "title": "테스트3",
+        "contents": "테스트입니다3",
+        "writer": "얀",
+        "createdTime": "2022-04-08T23:04:41.28068",
+        "cardStatus": "DONE"
+    }
+]
+```
