@@ -67,9 +67,9 @@
 ```json
 {
   "title": "테스트3",
-  "prevStatus": "Progress",
+  "prevStatus": "PROGRESS",
   "currentStatus": "DONE",
-  "action": "move"
+  "actionStatus": "MOVE"
 }
 ```
 
@@ -77,9 +77,9 @@
 ```json
 {
   "title": "테스트3",
-  "prevStatus": "Progress",
+  "prevStatus": "PROGRESS",
   "currentStatus": "DONE",
-  "action": "move"
+  "actionStatus": "MOVE"
   "actionTime": "2022-04-08T23:04:42.28068"
 }
 ```
