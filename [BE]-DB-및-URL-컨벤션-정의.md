@@ -66,12 +66,10 @@
 - 로그 -> 프론트가 백엔드
 ```json
 {
-  "id": "1",
   "title": "테스트3",
   "prevStatus": "Progress",
-  "nextStatus": "DONE",
+  "currentStatus": "DONE",
   "action": "move"
-  "actionTime": "2022-04-08T23:04:42.28068"
 }
 ```
 
@@ -80,7 +78,7 @@
 {
   "title": "테스트3",
   "prevStatus": "Progress",
-  "nextStatus": "DONE",
+  "currentStatus": "DONE",
   "action": "move"
   "actionTime": "2022-04-08T23:04:42.28068"
 }
