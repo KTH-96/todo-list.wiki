@@ -26,7 +26,7 @@
 }
 저장(POST)
 {
-    "cardIndex: "4"
+    "cardIndex": "4"
     "title": "테스트UPdate",
     "contents": "테스트입니다UPdate",
     "writer": "테스터1"
