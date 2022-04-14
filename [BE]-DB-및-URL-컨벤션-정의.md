@@ -21,13 +21,16 @@
     "cardIndex": "3",
     "title": "테스트UPdate",
     "contents": "테스트입니다UPdate",
+    "writer": "테스터1"
     "cardStatus": "DONE"
 }
 저장(POST)
 {
+    "cardIndex: "4"
     "title": "테스트UPdate",
     "contents": "테스트입니다UPdate",
-    "writer": "DONE"
+    "writer": "테스터1"
+    "cardStatus": "DONE"
 }
 ```
 ```json
