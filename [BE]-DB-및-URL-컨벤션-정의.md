@@ -14,6 +14,11 @@
 #### 2번째 정의
 ![스크린샷 2022-04-06 오후 6 18 56](https://user-images.githubusercontent.com/87681380/161942078-35ff10e6-7aee-42bf-81e3-d28c88aedc89.png)
 
+#### 최종 정의
+![스크린샷 2022-04-14 오후 6 00 14](https://user-images.githubusercontent.com/87681380/163351448-f71f5180-c97e-44d8-a670-d75702a1ef97.png)
+
+
+
 ### Json mock API
 ```json
 업데이트(PUT)
